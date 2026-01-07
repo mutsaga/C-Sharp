@@ -1,0 +1,14 @@
+E:\Users\User\source\repos\C#\ChatServer\obj\Debug\net10.0\ChatServer.GeneratedMSBuildEditorConfig.editorconfig
+E:\Users\User\source\repos\C#\ChatServer\obj\Debug\net10.0\ChatServer.AssemblyInfoInputs.cache
+E:\Users\User\source\repos\C#\ChatServer\obj\Debug\net10.0\ChatServer.AssemblyInfo.cs
+E:\Users\User\source\repos\C#\ChatServer\obj\Debug\net10.0\ChatServer.csproj.CoreCompileInputs.cache
+E:\Users\User\source\repos\C#\ChatServer\bin\Debug\net10.0\ChatServer.exe
+E:\Users\User\source\repos\C#\ChatServer\bin\Debug\net10.0\ChatServer.deps.json
+E:\Users\User\source\repos\C#\ChatServer\bin\Debug\net10.0\ChatServer.runtimeconfig.json
+E:\Users\User\source\repos\C#\ChatServer\bin\Debug\net10.0\ChatServer.dll
+E:\Users\User\source\repos\C#\ChatServer\bin\Debug\net10.0\ChatServer.pdb
+E:\Users\User\source\repos\C#\ChatServer\obj\Debug\net10.0\ChatServer.dll
+E:\Users\User\source\repos\C#\ChatServer\obj\Debug\net10.0\refint\ChatServer.dll
+E:\Users\User\source\repos\C#\ChatServer\obj\Debug\net10.0\ChatServer.pdb
+E:\Users\User\source\repos\C#\ChatServer\obj\Debug\net10.0\ChatServer.genruntimeconfig.cache
+E:\Users\User\source\repos\C#\ChatServer\obj\Debug\net10.0\ref\ChatServer.dll
